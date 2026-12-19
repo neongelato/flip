@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="./favicon.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="FLIP">
-<meta name="description" content="The rules change every 5 seconds. A one-thumb 3D neon arcade game by Vasilis Nikolaou.">
+<meta name="description" content="The rules change every 5 seconds. A one-thumb 3D neon arcade game by Neon Gelato.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;800;900&display=swap" rel="stylesheet">
 <style>
@@ -67,7 +67,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <button id="bSet"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Settings</button>
   </div>
   <div class="mrow" data-ui><button class="ghost" id="bShare">Share game</button><a class="coffee" href="https://revolut.me/vasilisn74" target="_blank" rel="noopener" data-don>Buy me a coffee</a></div>
-  <div class="by">a game by Vasilis Nikolaou · v2.0</div>
+  <div class="by">a game by Neon Gelato · v2.1</div>
 </div>
 
 <style>
@@ -202,7 +202,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 </div></div>
 <div id="thanks" class="ov hidden" data-ui><div class="card">
   <h2>Thank you!</h2><p>Every coffee keeps FLIP growing, with new rules, new worlds and fewer bugs.</p>
-  <p style="opacity:1;font-weight:800;margin-top:14px">Vasilis</p>
+  <p style="opacity:1;font-weight:800;margin-top:14px">Neon Gelato</p>
   <button class="ghost close" data-close="thanks">Back to the game</button>
 </div></div>
 <div id="shop" class="ov hidden" data-ui><div class="card">
@@ -250,7 +250,7 @@ import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
 
-const VERSION='2.0';
+const VERSION='2.1';
 const $=id=>document.getElementById(id);
 const cv=$('c');
 const WT=9,ZFAR=-72,CELL=1.5,LEN=150,ZC=ZFAR/2+6;
@@ -1097,7 +1097,7 @@ $('tSound').addEventListener('click',()=>{initAudio();settings.sound=!settings.s
 $('bTut').addEventListener('click',()=>{try{localStorage.removeItem('flip_tut')}catch(e){}toast('The tutorial will play on your next run');});
 
 // ---- share, QR, coffee ----
-const GAME_URL=location.hostname.endsWith('github.io')?location.origin+location.pathname:'https://vassilisnikolaou-png.github.io/flip/';
+const GAME_URL=location.hostname.endsWith('github.io')?location.origin+location.pathname:'https://neongelato.github.io/flip/';
 $('gurl').textContent=GAME_URL.replace('https://','');
 function drawQR(){const box=$('qr');if(box.dataset.done)return;try{const q=qrcode(0,'M');q.addData(GAME_URL);q.make();box.innerHTML=q.createSvgTag({cellSize:6,margin:2,scalable:true});box.dataset.done=1;}catch(e){box.textContent=GAME_URL;}}
 $('bShare').addEventListener('click',()=>{drawQR();showOv('shareov');});

@@ -1,4 +1,4 @@
-const CACHE='flip-v2.0';
+const CACHE='flip-v2.1';
 const FILES=[
 "./",
 "./favicon.png",
