@@ -1,4 +1,4 @@
-FLIP v1.0 - a game by Vasilis Nikolaou
+FLIP v2.0 - a game by Vasilis Nikolaou
 
 Upload to GitHub:
 1. Create a new public repository named: flip
