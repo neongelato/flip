@@ -1,4 +1,4 @@
-FLIP v2.1 - a game by Neon Gelato
+FLIP v2.2 - a game by Neon Gelato
 
 Upload to GitHub:
 1. Create a new public repository named: flip
